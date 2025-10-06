@@ -6,6 +6,6 @@ from core.management.seeders.tenant_seeder import tenant_seeder
 
 class Command(BaseCommand):
     def handle(self, *args, **options):
-        role_seeder()
         tenant_seeder()
+        role_seeder()
 

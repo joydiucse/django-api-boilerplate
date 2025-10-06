@@ -1,4 +1,4 @@
-from core.models import Permission, Role
+from core.models import Permission, Role, Tenant
 
 
 def permissions_seeder():
@@ -67,6 +67,7 @@ def role_seeder():
         },
         {
             "scope": "tenant",
+            "tenant": Tenant.objects.get(id=1),
             "name": "Tenant Manager",
             "description": "Manage tenant-specific resources",
             "has_full_access": False,
@@ -77,6 +78,7 @@ def role_seeder():
         },
         {
             "scope": "tenant",
+            "tenant": Tenant.objects.get(id=1) ,
             "name": "Viewer",
             "description": "Read-only access",
             "has_full_access": False,

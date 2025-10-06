@@ -3,21 +3,15 @@ from core.models import Tenant
 def tenant_seeder():
     data = [
         {
-            "name": "System Tenant",
-            "short_name": "system",
-            "slug": "system",
+            "name": "Demo Tenant",
+            "short_name": "Demo",
+            "slug": "demo",
             "is_active": True
         },
         {
-            "name": "Tenant A",
-            "short_name": "tenant_a",
-            "slug": "tenant-a",
-            "is_active": True
-        },
-        {
-            "name": "Tenant B",
-            "short_name": "tenant_b",
-            "slug": "tenant-b",
+            "name": "Nexdecade Technology",
+            "short_name": "Nexdecade",
+            "slug": "nexdecade",
             "is_active": True
         }
     ]
