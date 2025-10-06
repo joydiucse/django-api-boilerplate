@@ -1,3 +1,5 @@
+from django.contrib.auth.hashers import make_password
+
 from core.models import Tenant, Role, User
 
 
@@ -22,6 +24,7 @@ def user_seeder():
     ]
 
     for item in data:
-        User.objects.create(**item)
+        password = item.pop('password')
+        User.objects.create(**item, password = make_password(password))
     print("Users successfully seeded.")
 
