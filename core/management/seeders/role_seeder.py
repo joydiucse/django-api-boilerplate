@@ -68,6 +68,13 @@ def role_seeder():
         {
             "scope": "tenant",
             "tenant": Tenant.objects.get(id=1),
+            "name": "Super Admin",
+            "has_full_access": True,
+            "permissions": []
+        },
+        {
+            "scope": "tenant",
+            "tenant": Tenant.objects.get(id=1),
             "name": "Tenant Manager",
             "description": "Manage tenant-specific resources",
             "has_full_access": False,

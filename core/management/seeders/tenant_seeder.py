@@ -19,5 +19,4 @@ def tenant_seeder():
     for item in data:
         Tenant.objects.create(**item)
     print("Tenants successfully seeded.")
-# Run the seeder
-tenant_seeder()
+
